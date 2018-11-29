@@ -1,4 +1,4 @@
-Welcome to the Bot wiki - We are glad you came!
+Welcome to the BotWorks (including DataSpider and Kosh)  wiki - We are glad you came!
 # Overview
 The Bot ecosystemis a technology developed by a partnership between GlaxoSmithKline (GSK) and Modak Analytics as a framework for ingestion and curation for the Big Data Platform that evolved over the last few years.  Bots operate in the larger Hadoop ecosystem and provide both functionality and orchestration for both simple source to target data movement as well as much more complicated multi-step data curation processes.
 
