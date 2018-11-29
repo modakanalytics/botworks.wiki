@@ -1,4 +1,5 @@
 * [Home](https://github.com/modakanalytics/botworks/wiki)
-    * [Why the Bot approach](https://github.com/modakanalytics/botworks/wiki/BotWorks-101.-Why-the-Bot-approach)
-    * [Bots - some defining characteristics](https://github.com/modakanalytics/bots/wiki/Bots-102:-Bot-Ecosystem---some-defining-characteristics)
-    * [Do you have what it takes to be a Bot](https://github.com/modakanalytics/bots/wiki/Bots-103:-Do-you-have-what-it-takes-to-be-a-Bot)
+    * BotWorks
+        * [Why the Bot approach](https://github.com/modakanalytics/botworks/wiki/BotWorks-101.-Why-the-Bot-approach)
+        * [Bots - some defining characteristics](https://github.com/modakanalytics/bots/wiki/Bots-102:-Bot-Ecosystem---some-defining-characteristics)
+        * [Do you have what it takes to be a Bot](https://github.com/modakanalytics/bots/wiki/Bots-103:-Do-you-have-what-it-takes-to-be-a-Bot)
