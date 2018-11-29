@@ -5,6 +5,7 @@
     * [Do you have what it takes to be a Bot](https://github.com/modakanalytics/botworks/wiki/Bots-103:-Do-you-have-what-it-takes-to-be-a-Bot)
   * [DataSpider](https://github.com/modakanalytics/botworks/wiki/DataSpider)
     * [Metadata crawling made easy](https://github.com/modakanalytics/botworks/wiki/DataSpider-101:-Meta-data-crawling-made-easy)
+    * [CDC and Rollbacks]()
   * [Kosh](https://github.com/modakanalytics/botworks/wiki/Kosh)
     * [Metadata is the Foundation of metaprogramming](https://github.com/modakanalytics/botworks/wiki/Kosh-101:-Meta-data-is-the-Foundation-of-meta-programming)
     * [Memory like an elephant with Type 2 data](https://github.com/modakanalytics/botworks/wiki/Kosh-102:-A-memory-like-an-elephant-with-Type-2-data)
