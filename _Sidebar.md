@@ -9,6 +9,6 @@
     * [Metadata is the Foundation of metaprogramming](https://github.com/modakanalytics/botworks/wiki/Kosh-101:-Meta-data-is-the-Foundation-of-meta-programming)
     * [Memory like an elephant with Type 2 data](https://github.com/modakanalytics/botworks/wiki/Kosh-102:-A-memory-like-an-elephant-with-Type-2-data)
     * [With lineage you are lost](https://github.com/modakanalytics/botworks/wiki/Kosh-103:-Ingestion-vs-Curation-without-Lineage-you-are-lost)
-  * Tutorial Information
+  * [Tutorial Information](https://github.com/modakanalytics/botworks/wiki/Tutorial-Information)
     * [Kosh, DataSpider,and BotWorks Example](https://github.com/modakanalytics/botworks/wiki/Tutorial-101:-An-example-of-Kosh,-DataSpider,-and-the-BotWorks-Ecosystem)
     * [The prerequisites](https://github.com/modakanalytics/botworks/wiki/Tutorial-102:-The-prerequisites-for-running-the-Bot-tutorial-example)
