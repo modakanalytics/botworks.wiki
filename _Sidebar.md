@@ -5,6 +5,7 @@
     * [Do you have what it takes to be a Bot](https://github.com/modakanalytics/botworks/wiki/Bots-103:-Do-you-have-what-it-takes-to-be-a-Bot)
   * DataSpider
   * Kosh
+    * [Metadata is the Foundation of metaprogramming](https://github.com/modakanalytics/botworks/wiki/Kosh-101:-Meta-data-is-the-Foundation-of-meta-programming)
   * Tutorial Information
     * [Kosh, DataSpider,and BotWorks Example](https://github.com/modakanalytics/botworks/wiki/Tutorial-101:-An-example-of-Kosh,-DataSpider,-and-the-BotWorks-Ecosystem)
     * [The prerequisites](https://github.com/modakanalytics/botworks/wiki/Tutorial-102:-The-prerequisites-for-running-the-Bot-tutorial-example)
