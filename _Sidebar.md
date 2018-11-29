@@ -3,7 +3,7 @@
     * [Why the Bot approach](https://github.com/modakanalytics/botworks/wiki/BotWorks-101.-Why-the-Bot-approach)
     * [Bots - some defining characteristics](https://github.com/modakanalytics/botworks/wiki/Bots-102:-Bot-Ecosystem---some-defining-characteristics)
     * [Do you have what it takes to be a Bot](https://github.com/modakanalytics/botworks/wiki/Bots-103:-Do-you-have-what-it-takes-to-be-a-Bot)
-  * DataSpider
+  * [DataSpider](https://github.com/modakanalytics/botworks/wiki/DataSpider)
   * Kosh
     * [Metadata is the Foundation of metaprogramming](https://github.com/modakanalytics/botworks/wiki/Kosh-101:-Meta-data-is-the-Foundation-of-meta-programming)
     * [Memory like an elephant with Type 2 data](https://github.com/modakanalytics/botworks/wiki/Kosh-102:-A-memory-like-an-elephant-with-Type-2-data)
