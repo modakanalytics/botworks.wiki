@@ -7,3 +7,4 @@
   * Kosh
   * Tutorial Information
     * [Kosh, DataSpider,and BotWorks Example](https://github.com/modakanalytics/botworks/wiki/Tutorial-101:-An-example-of-Kosh,-DataSpider,-and-the-BotWorks-Ecosystem)
+    * [The prerequisites](https://github.com/modakanalytics/botworks/wiki/Tutorial-102:-The-prerequisites-for-running-the-Bot-tutorial-example)
