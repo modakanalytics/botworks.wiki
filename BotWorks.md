@@ -1,0 +1,1 @@
+BotWorks: This is a very decoupled, asynchronous and meta-data driven framework for deploying tasks related to data ingestion, data curation, and numerous other types of activities.
