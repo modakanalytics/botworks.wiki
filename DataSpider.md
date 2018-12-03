@@ -1,1 +1,0 @@
-This is an application that can crawl across many types of enterprise data sources and populate the Kosh metadata repository with the information needed for Bots to orchestrate the ingestion of data sources into the Big Data repository as well as to perform curation activities within the system.
