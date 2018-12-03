@@ -1,7 +1,7 @@
 # Overview
 A BotMessage is a JSON formatted document that has a specific structure to allow proper processing.  There are a few things that you should be aware of:
 1. All BotMessages are JSON documents with a standard format.  The overall structure of the message is described later in this page.
-1. The only portion of a BotMessage that may does not have a defined structure is the 'data' section of the document, and that format is determined by the needs of each particular type of Bot.
+1. The only portion of a BotMessage that may not have a defined structure is the 'data' section of the document, and that format is determined by the needs of each particular type of Bot.
 1. Receipt, parsing and publishing of all BotMessages is done by the BaseBot class.
 1. Within the Bot ecosystem, BotMessages are created by the rendering of a StringTemplate.
 # Message Structure
