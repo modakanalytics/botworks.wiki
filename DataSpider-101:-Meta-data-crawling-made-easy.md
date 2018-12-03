@@ -1,4 +1,4 @@
-ataSpider is a meta-data crawler for relational databases (currently Oracle, SqlServer,PostgresSQL, and MySQL) that is tightly integrated with the Kosh data model. DataSpider is also meta-data driven from prescriptive information entered when the basic datastore information is entered into Kosh.  The primary purpose of DataSpider is to make sure meta-data stored in Kosh reflects a very current state of the various enterprise datastores.  The typical life cycle of the process is as follows:
+DataSpider is a meta-data crawler for relational databases (currently Oracle, SqlServer,PostgresSQL, and MySQL) that is tightly integrated with the Kosh data model. DataSpider is also meta-data driven from prescriptive information entered when the basic datastore information is entered into Kosh.  The primary purpose of DataSpider is to make sure meta-data stored in Kosh reflects a very current state of the various enterprise datastores.  The typical life cycle of the process is as follows:
 1. Prerequisites
     * Population of basic information into Kosh.  This really just includes basic connection information
         * Location (host/port) information for the datastore
