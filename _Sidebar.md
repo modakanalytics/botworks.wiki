@@ -1,4 +1,7 @@
 * [Home](https://github.com/modakanalytics/botworks/wiki)
+* [Home](https://github.com/modakanalytics/dataspider/wiki)
+* [Kosh     - Home](https://github.com/modakanalytics/kosh/wiki)
+* [Tutorials - Home](https://github.com/modakanalytics/tutorials/wiki)
   * [BotWorks](https://github.com/modakanalytics/botworks/wiki/BotWorks)
     * [Why the Bot approach](https://github.com/modakanalytics/botworks/wiki/BotWorks-101.-Why-the-Bot-approach)
     * [Bots - some defining characteristics](https://github.com/modakanalytics/botworks/wiki/BotWorks-102:-Bot-Ecosystem---some-defining-characteristics)
