@@ -3,6 +3,7 @@
     * [Why the Bot approach](https://github.com/modakanalytics/botworks/wiki/BotWorks-101.-Why-the-Bot-approach)
     * [Bots - some defining characteristics](https://github.com/modakanalytics/botworks/wiki/Bots-102:-Bot-Ecosystem---some-defining-characteristics)
     * [Do you have what it takes to be a Bot](https://github.com/modakanalytics/botworks/wiki/Bots-103:-Do-you-have-what-it-takes-to-be-a-Bot)
+    * [Bot Messages explained](https://github.com/modakanalytics/botworks/wiki/BotWorks-104:-Bot-Messages-explained)
     * [All problems can be solved with HashMaps and StringTemplates](https://github.com/modakanalytics/botworks/wiki/BotWorks-105:-https://github.com/modakanalytics/botworks/wiki/BotWorks-105:-All-problems-can-be-solved-with-HashMaps-and-StringTemplates)
   * [DataSpider](https://github.com/modakanalytics/dataspider/wiki)
     * [Metadata crawling made easy](https://github.com/modakanalytics/dataspider/wiki/DataSpider-101:-Meta-data-crawling-made-easy)
