@@ -1,6 +1,6 @@
 Welcome to the BotWorks (including DataSpider and Kosh)  wiki - We are glad you came!
 # Overview
-The Bot ecosystemis a technology developed by a partnership between GlaxoSmithKline (GSK) and Modak Analytics as a framework for ingestion and curation for the Big Data Platform that evolved over the last few years.  Bots operate in the larger Hadoop ecosystem and provide both functionality and orchestration for both simple source to target data movement as well as much more complicated multi-step data curation processes.
+The BotWorks ecosystem is a technology developed by a partnership between GlaxoSmithKline (GSK) and Modak Analytics as a framework for ingestion and curation for the Big Data Platform that evolved over the last few years.  Bots operate in the larger Hadoop ecosystem and provide both functionality and orchestration for both simple source to target data movement as well as much more complicated multi-step data curation processes.
 
 In 2018 a decision was made to opensource the basic Bot code, a meta-data crawler, and a meta-data design specification.  A brief overview of each:
 
